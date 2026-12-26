@@ -39,6 +39,14 @@ flowchart TD
 
 습니다.
 
+## 자율 도킹 시뮬레이션 결과
+
+강화학습 정책을 적용한 조류 및 파랑 외란 환경에서의 자율 도킹 시뮬레이션입니다.
+
+https://github.com/user-attachments/assets/166b8151-6775-470a-9a37-8012a8f6aa5e
+
+
+
 ## 기술 스택
 
 MATLAB · Reinforcement Learning Toolbox · Reward Engineering · Autonomous Control · Simulation
